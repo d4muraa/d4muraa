@@ -1,93 +1,98 @@
 <div align="center">
 
-# Daffa Murtadha
+#  I'm Daffa Murtadha 
 
-**D4 Cyber Security Student at Politeknik Negeri Batam**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3DDC97&center=true&vCenter=true&width=600&lines=Cyber+Security+Student;AppSec+%26+DevSecOps+Enthusiast;Breaking+and+Securing+Web+Apps;Leveling+up+Daily!" alt="Typing SVG" />
+
+**`[ Class: D4 Cyber Security @ Politeknik Negeri Batam ]`**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daffamurtadha/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daffamurtadhaa@gmail.com)
-
-<br>
 
 [![GitHub followers](https://img.shields.io/github/followers/d4muraa?style=flat&logo=github&label=Followers)](https://github.com/d4muraa)
 [![Profile views](https://komarev.com/ghpvc/?username=d4muraa&style=flat&color=blue)](https://github.com/d4muraa)
 
 <br>
 
-I focus on practical, verifiable security engineering: mapping application flows, testing access controls, documenting risks, and validating fixes. My work emphasizes secure development, automated security gates, and detection engineering.
+*"I focus on practical, verifiable security engineering: mapping application flows, testing access controls, documenting risks, and validating fixes. Currently grinding to master secure development, automated security gates, and detection engineering."*
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
 
-### 🎯 Focus Areas
+### ⚔️ Player Focus Areas
 
-| **Application Security** | **Security Assessment** | **API & Identity** |
+| **🛡️ Application Security** | **🔍 Security Assessment** | **🔮 API & Identity** |
 | :--- | :--- | :--- |
 | Access control, authentication, and web vulnerability assessment. | Manual testing, SAST, SCA, and DAST. | Object-level authorization, token handling, and access control. |
 
-| **Secure Development & DevSecOps** | **Security Monitoring & Detection** | **Network & Infrastructure** |
+| **⚙️ Secure Dev & DevSecOps** | **👁️ Security Monitoring** | **🌐 Network & Infrastructure** |
 | :--- | :--- | :--- |
 | Secure SDLC, CI/CD pipelines, and SBOM generation. | Log analysis, custom detection rules, and active response. | TCP/IP, Linux, and service exposure analysis. |
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
 
-### 🛠️ Technical Stack & Tools
+### 🧰 Skill Tree (Tech Stack)
 
-**Development & AppSec**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burp-suite&logoColor=white)
-
-<br>
-
-**DevSecOps & Infrastructure**<br>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**⚔️ Offensive & Development**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&logoColor=white)
 
 <br>
 
-**Security Operations (SecOps)**<br>
-![Wazuh](https://img.shields.io/badge/Wazuh-3AAEE1?style=flat-square&logo=wazuh&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
+**🛡️ DevSecOps & Infrastructure**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<br>
+
+**👁️ Defensive (Purple Team)**<br>
+![Wazuh](https://img.shields.io/badge/Wazuh-3AAEE1?style=for-the-badge&logo=wazuh&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
 
-### 🚀 Featured Projects
+### 📜 Quest Log (Featured Projects)
 
 </div>
 
-**1. [Employee Portal Security Lifecycle](https://github.com/d4muraa/employee-portal) (In Progress)**
+**⚔️ [Main Quest: Employee Portal Security Lifecycle](https://github.com/d4muraa/employee-portal) `[IN PROGRESS]`**
 > *An end-to-end security engineering project simulating a real-world Software Security Development Lifecycle (SSDLC).*
 > *   **Phase 1 (Development):** Flask, PostgreSQL, RBAC, Ownership Check, Docker.
 > *   **Phase 2 (AppSec):** Manual testing (IDOR, PrivEsc), Burp Suite, CVSS reporting.
-> *   **Phase 3 (DevSecOps):** GitHub Actions, Gitleaks (Secret), Semgrep (SAST), Trivy (SCA), Syft (SBOM).
-> *   **Phase 4 (Purple Team):** Wazuh SIEM integration, Custom XML detection rules, Active Response.
-> *   **Phase 5 & 6:** Peer testing (ROE), Metrics (MTTD/MTTR), and Architecture Documentation.
+> *   **Phase 3 (DevSecOps):** GitHub Actions, Gitleaks, Semgrep, Trivy, Syft (SBOM).
+> *   **Phase 4 (Purple Team):** Wazuh SIEM, Custom XML detection rules, Active Response.
+> *   **Phase 5 & 6:** Peer testing (ROE), Metrics (MTTD/MTTR), Documentation.
 
-**2. [SIEM/XDR Attack & Defend Lab](https://github.com/d4muraa/wazuh-siem-attack-defend-lab)**
+**🛡️ [Side Quest: SIEM/XDR Attack & Defend Lab](https://github.com/d4muraa/wazuh-siem-attack-defend-lab)**
 > *A controlled lab environment for practicing log collection, event analysis, and security alert validation using Wazuh, Kali Linux, and DVWA mapped to MITRE ATT&CK.*
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
 
-### 📊 GitHub Activity
+### 📊 Character Stats
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=d4muraa&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d4muraa&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=d4muraa&show_icons=true&hide_border=true&theme=radical&title_color=3DDC97&icon_color=3DDC97" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d4muraa&layout=compact&hide_border=true&theme=radical&title_color=3DDC97" alt="Top languages" />
+
+<br>
+<br>
+
+*"Security is not a product, but a process." — Leveling up one phase at a time.*
 
 </div>
