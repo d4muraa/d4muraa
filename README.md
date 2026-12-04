@@ -87,12 +87,30 @@
 
 ### 📊 Character Stats
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=d4muraa&show_icons=true&hide_border=true&theme=radical&title_color=3DDC97&icon_color=3DDC97" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d4muraa&layout=compact&hide_border=true&theme=radical&title_color=3DDC97" alt="Top languages" />
+<br>
+
+<img src="https://github-contributor-stats.vercel.app/api?username=d4muraa&limit=5&theme=algolia&combine_all_yearly_contributions=true" width="100%" alt="Contributor Stats" />
 
 <br>
 <br>
 
-*"Security is not a product, but a process." — Leveling up one phase at a time.*
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=d4muraa&theme=algolia" width="100%" alt="Profile Details" />
+
+<br>
+<br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=d4muraa&theme=algolia" width="49%" alt="Repos per Language" /> 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=d4muraa&theme=algolia" width="49%" alt="Most Commit Language" />
+
+<br>
+<br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=d4muraa&theme=algolia" width="49%" alt="Stats" /> 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=d4muraa&theme=algolia&utcOffset=7" width="49%" alt="Productive Time" />
+
+<br>
+<br>
+
+*"Security is not a product, but a process." — Leveling up one phase at a time.* 🚀
 
 </div>
