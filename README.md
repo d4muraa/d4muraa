@@ -89,27 +89,27 @@
 
 <br>
 
-<img src="https://github-contributor-stats.vercel.app/api?username=d4muraa&limit=5&theme=algolia&combine_all_yearly_contributions=true" width="100%" alt="Contributor Stats" />
+<!-- Streak Stats -->
+<img src="https://streak-stats.demolab.com?user=d4muraa&theme=algolia&hide_border=true" width="100%" alt="GitHub Streak" />
 
-<br>
-<br>
+<br><br>
 
+<!-- Profile Details -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=d4muraa&theme=algolia" width="100%" alt="Profile Details" />
 
-<br>
-<br>
+<br><br>
 
+<!-- Repos & Commit Language (Berdampingan) -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=d4muraa&theme=algolia" width="49%" alt="Repos per Language" /> 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=d4muraa&theme=algolia" width="49%" alt="Most Commit Language" />
 
-<br>
-<br>
+<br><br>
 
+<!-- Stats & Productive Time (Berdampingan) -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=d4muraa&theme=algolia" width="49%" alt="Stats" /> 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=d4muraa&theme=algolia&utcOffset=7" width="49%" alt="Productive Time" />
 
-<br>
-<br>
+<br><br>
 
 *"Security is not a product, but a process." — Leveling up one phase at a time.* 🚀
 
